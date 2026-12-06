@@ -198,10 +198,11 @@ def load_title_overrides():
     return {}
 
 
-# 覆盖表产品的机型 -> custom_label_3 值（仅这两组写入，其余机型不输出该字段）
+# 覆盖表产品的机型 -> custom_label_3 值（仅登记过的机型写入，其余不输出该字段）
 MODEL_LABELS = {
     "iPhone 17": "ip17",
     "iPhone 17 Pro Max": "ip17promax",
+    "iPhone 15": "ip15",
 }
 
 
